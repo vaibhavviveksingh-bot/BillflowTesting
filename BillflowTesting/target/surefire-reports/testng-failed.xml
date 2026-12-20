@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [BillFlow Automation Test Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="BillFlow Web Application Tests(failed)" verbose="0">
+    <classes>
+      <class name="com.billflow.tests.CustomerManagementTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="verifyAddCustomerAndDisplayCard"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.billflow.tests.CustomerManagementTest -->
+      <class name="com.billflow.tests.ProductManagementTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="verifyAddProductAndDisplayInList"/>
+          <include name="verifyCreateCategory"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.billflow.tests.ProductManagementTest -->
+      <class name="com.billflow.tests.BillingAndCalculationTest">
+        <methods>
+          <include name="verifyStockDecrementedAfterBill"/>
+          <include name="tearDown"/>
+          <include name="verifySaveBillAndPreviewInvoice"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.billflow.tests.BillingAndCalculationTest -->
+    </classes>
+  </test> <!-- BillFlow Web Application Tests(failed) -->
+</suite> <!-- Failed suite [BillFlow Automation Test Suite] -->

@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="18" passed="18" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-20T22:31:18 IST" name="BillFlow Automation Test Suite" finished-at="2026-12-20T22:33:28 IST" duration-ms="129789">
+    <groups>
+    </groups>
+    <test started-at="2026-12-20T22:31:18 IST" name="BillFlow Web Application Tests" finished-at="2026-12-20T22:33:28 IST" duration-ms="129789">
+      <class name="com.billflow.tests.DashboardAndReportsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.DashboardAndReportsTest@72d1ad2e]" started-at="2026-12-20T22:33:11 IST" name="setUp" finished-at="2026-12-20T22:33:13 IST" duration-ms="1987" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyDashboardMetricsAndRecentBills()[pri:1, instance:com.billflow.tests.DashboardAndReportsTest@72d1ad2e]" started-at="2026-12-20T22:33:13 IST" name="verifyDashboardMetricsAndRecentBills" finished-at="2026-12-20T22:33:20 IST" duration-ms="6331" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDashboardMetricsAndRecentBills -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.DashboardAndReportsTest@72d1ad2e]" started-at="2026-12-20T22:33:20 IST" name="tearDown" finished-at="2026-12-20T22:33:20 IST" duration-ms="119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.DashboardAndReportsTest@72d1ad2e]" started-at="2026-12-20T22:33:20 IST" name="setUp" finished-at="2026-12-20T22:33:22 IST" duration-ms="2244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifySalesReportsAndSettingsProfile()[pri:2, instance:com.billflow.tests.DashboardAndReportsTest@72d1ad2e]" started-at="2026-12-20T22:33:22 IST" name="verifySalesReportsAndSettingsProfile" finished-at="2026-12-20T22:33:28 IST" duration-ms="5853" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySalesReportsAndSettingsProfile -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.DashboardAndReportsTest@72d1ad2e]" started-at="2026-12-20T22:33:28 IST" name="tearDown" finished-at="2026-12-20T22:33:28 IST" duration-ms="119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.billflow.tests.DashboardAndReportsTest -->
+      <class name="com.billflow.tests.BillingAndCalculationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.BillingAndCalculationTest@595b007d]" started-at="2026-12-20T22:32:32 IST" name="setUp" finished-at="2026-12-20T22:32:34 IST" duration-ms="2198" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifySaveBillDisabledWithoutItems()[pri:1, instance:com.billflow.tests.BillingAndCalculationTest@595b007d]" started-at="2026-12-20T22:32:34 IST" name="verifySaveBillDisabledWithoutItems" finished-at="2026-12-20T22:32:39 IST" duration-ms="4510" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySaveBillDisabledWithoutItems -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.BillingAndCalculationTest@595b007d]" started-at="2026-12-20T22:32:39 IST" name="tearDown" finished-at="2026-12-20T22:32:39 IST" duration-ms="160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.BillingAndCalculationTest@595b007d]" started-at="2026-12-20T22:32:39 IST" name="setUp" finished-at="2026-12-20T22:32:41 IST" duration-ms="1733" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyGstAndDiscountCalculationInNewBill()[pri:2, instance:com.billflow.tests.BillingAndCalculationTest@595b007d]" started-at="2026-12-20T22:32:41 IST" name="verifyGstAndDiscountCalculationInNewBill" finished-at="2026-12-20T22:32:48 IST" duration-ms="7100" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyGstAndDiscountCalculationInNewBill -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.BillingAndCalculationTest@595b007d]" started-at="2026-12-20T22:32:48 IST" name="tearDown" finished-at="2026-12-20T22:32:48 IST" duration-ms="152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.BillingAndCalculationTest@595b007d]" started-at="2026-12-20T22:32:48 IST" name="setUp" finished-at="2026-12-20T22:32:50 IST" duration-ms="2010" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifySaveBillAndPreviewInvoice()[pri:3, instance:com.billflow.tests.BillingAndCalculationTest@595b007d]" started-at="2026-12-20T22:32:50 IST" name="verifySaveBillAndPreviewInvoice" finished-at="2026-12-20T22:33:01 IST" duration-ms="11057" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySaveBillAndPreviewInvoice -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.BillingAndCalculationTest@595b007d]" started-at="2026-12-20T22:33:01 IST" name="tearDown" finished-at="2026-12-20T22:33:01 IST" duration-ms="163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.BillingAndCalculationTest@595b007d]" started-at="2026-12-20T22:33:01 IST" name="setUp" finished-at="2026-12-20T22:33:04 IST" duration-ms="2788" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyStockDecrementedAfterBill()[pri:4, instance:com.billflow.tests.BillingAndCalculationTest@595b007d]" started-at="2026-12-20T22:33:04 IST" name="verifyStockDecrementedAfterBill" finished-at="2026-12-20T22:33:11 IST" duration-ms="7358" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStockDecrementedAfterBill -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.BillingAndCalculationTest@595b007d]" started-at="2026-12-20T22:33:11 IST" name="tearDown" finished-at="2026-12-20T22:33:11 IST" duration-ms="147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.billflow.tests.BillingAndCalculationTest -->
+      <class name="com.billflow.tests.ProductManagementTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.ProductManagementTest@16293aa2]" started-at="2026-12-20T22:31:55 IST" name="setUp" finished-at="2026-12-20T22:31:57 IST" duration-ms="1767" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyAddProductAndDisplayInList()[pri:1, instance:com.billflow.tests.ProductManagementTest@16293aa2]" started-at="2026-12-20T22:31:57 IST" name="verifyAddProductAndDisplayInList" finished-at="2026-12-20T22:32:03 IST" duration-ms="5630" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddProductAndDisplayInList -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.ProductManagementTest@16293aa2]" started-at="2026-12-20T22:32:03 IST" name="tearDown" finished-at="2026-12-20T22:32:03 IST" duration-ms="142" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.ProductManagementTest@16293aa2]" started-at="2026-12-20T22:32:03 IST" name="setUp" finished-at="2026-12-20T22:32:05 IST" duration-ms="1943" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyProductSearchFilter()[pri:2, instance:com.billflow.tests.ProductManagementTest@16293aa2]" started-at="2026-12-20T22:32:05 IST" name="verifyProductSearchFilter" finished-at="2026-12-20T22:32:09 IST" duration-ms="4160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductSearchFilter -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.ProductManagementTest@16293aa2]" started-at="2026-12-20T22:32:09 IST" name="tearDown" finished-at="2026-12-20T22:32:09 IST" duration-ms="131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.ProductManagementTest@16293aa2]" started-at="2026-12-20T22:32:09 IST" name="setUp" finished-at="2026-12-20T22:32:11 IST" duration-ms="2076" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyCreateCategory()[pri:3, instance:com.billflow.tests.ProductManagementTest@16293aa2]" started-at="2026-12-20T22:32:11 IST" name="verifyCreateCategory" finished-at="2026-12-20T22:32:18 IST" duration-ms="6329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCreateCategory -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.ProductManagementTest@16293aa2]" started-at="2026-12-20T22:32:18 IST" name="tearDown" finished-at="2026-12-20T22:32:18 IST" duration-ms="120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.billflow.tests.ProductManagementTest -->
+      <class name="com.billflow.tests.AuthValidationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.AuthValidationTest@5c5eefef]" started-at="2026-12-20T22:31:27 IST" name="setUp" finished-at="2026-12-20T22:31:29 IST" duration-ms="1945" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyCreateAccountLogsIntoDashboard()[pri:1, instance:com.billflow.tests.AuthValidationTest@5c5eefef]" started-at="2026-12-20T22:31:29 IST" name="verifyCreateAccountLogsIntoDashboard" finished-at="2026-12-20T22:31:38 IST" duration-ms="8666" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCreateAccountLogsIntoDashboard -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.AuthValidationTest@5c5eefef]" started-at="2026-12-20T22:31:38 IST" name="tearDown" finished-at="2026-12-20T22:31:38 IST" duration-ms="131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.AuthValidationTest@5c5eefef]" started-at="2026-12-20T22:31:38 IST" name="setUp" finished-at="2026-12-20T22:31:40 IST" duration-ms="2210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifySignOutAndSignIn()[pri:2, instance:com.billflow.tests.AuthValidationTest@5c5eefef]" started-at="2026-12-20T22:31:40 IST" name="verifySignOutAndSignIn" finished-at="2026-12-20T22:31:48 IST" duration-ms="7401" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySignOutAndSignIn -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.AuthValidationTest@5c5eefef]" started-at="2026-12-20T22:31:48 IST" name="tearDown" finished-at="2026-12-20T22:31:48 IST" duration-ms="165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.AuthValidationTest@5c5eefef]" started-at="2026-12-20T22:31:48 IST" name="setUp" finished-at="2026-12-20T22:31:50 IST" duration-ms="1630" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyInvalidLoginShowsError()[pri:3, instance:com.billflow.tests.AuthValidationTest@5c5eefef]" started-at="2026-12-20T22:31:50 IST" name="verifyInvalidLoginShowsError" finished-at="2026-12-20T22:31:51 IST" duration-ms="1327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidLoginShowsError -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.AuthValidationTest@5c5eefef]" started-at="2026-12-20T22:31:51 IST" name="tearDown" finished-at="2026-12-20T22:31:51 IST" duration-ms="132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.AuthValidationTest@5c5eefef]" started-at="2026-12-20T22:31:51 IST" name="setUp" finished-at="2026-12-20T22:31:53 IST" duration-ms="1706" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyWeakPasswordSignupShowsError()[pri:4, instance:com.billflow.tests.AuthValidationTest@5c5eefef]" started-at="2026-12-20T22:31:53 IST" name="verifyWeakPasswordSignupShowsError" finished-at="2026-12-20T22:31:55 IST" duration-ms="2534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWeakPasswordSignupShowsError -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.AuthValidationTest@5c5eefef]" started-at="2026-12-20T22:31:55 IST" name="tearDown" finished-at="2026-12-20T22:31:55 IST" duration-ms="112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.billflow.tests.AuthValidationTest -->
+      <class name="com.billflow.tests.CustomerManagementTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.CustomerManagementTest@5158b42f]" started-at="2026-12-20T22:32:18 IST" name="setUp" finished-at="2026-12-20T22:32:20 IST" duration-ms="1819" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyAddCustomerAndDisplayCard()[pri:1, instance:com.billflow.tests.CustomerManagementTest@5158b42f]" started-at="2026-12-20T22:32:20 IST" name="verifyAddCustomerAndDisplayCard" finished-at="2026-12-20T22:32:25 IST" duration-ms="5455" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddCustomerAndDisplayCard -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.CustomerManagementTest@5158b42f]" started-at="2026-12-20T22:32:25 IST" name="tearDown" finished-at="2026-12-20T22:32:25 IST" duration-ms="144" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.CustomerManagementTest@5158b42f]" started-at="2026-12-20T22:32:25 IST" name="setUp" finished-at="2026-12-20T22:32:27 IST" duration-ms="2123" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyCustomerSearchFilter()[pri:2, instance:com.billflow.tests.CustomerManagementTest@5158b42f]" started-at="2026-12-20T22:32:27 IST" name="verifyCustomerSearchFilter" finished-at="2026-12-20T22:32:32 IST" duration-ms="4674" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCustomerSearchFilter -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.CustomerManagementTest@5158b42f]" started-at="2026-12-20T22:32:32 IST" name="tearDown" finished-at="2026-12-20T22:32:32 IST" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.billflow.tests.CustomerManagementTest -->
+      <class name="com.billflow.tests.AuthPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.AuthPageTest@1a451d4d]" started-at="2026-12-20T22:31:18 IST" name="setUp" finished-at="2026-12-20T22:31:22 IST" duration-ms="3605" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyAuthPageBrandingAndTitle()[pri:1, instance:com.billflow.tests.AuthPageTest@1a451d4d]" started-at="2026-12-20T22:31:22 IST" name="verifyAuthPageBrandingAndTitle" finished-at="2026-12-20T22:31:22 IST" duration-ms="69" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAuthPageBrandingAndTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.AuthPageTest@1a451d4d]" started-at="2026-12-20T22:31:22 IST" name="tearDown" finished-at="2026-12-20T22:31:22 IST" duration-ms="125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.AuthPageTest@1a451d4d]" started-at="2026-12-20T22:31:22 IST" name="setUp" finished-at="2026-12-20T22:31:24 IST" duration-ms="1984" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifySignInFormFieldsDisplayed()[pri:2, instance:com.billflow.tests.AuthPageTest@1a451d4d]" started-at="2026-12-20T22:31:24 IST" name="verifySignInFormFieldsDisplayed" finished-at="2026-12-20T22:31:24 IST" duration-ms="99" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySignInFormFieldsDisplayed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.AuthPageTest@1a451d4d]" started-at="2026-12-20T22:31:24 IST" name="tearDown" finished-at="2026-12-20T22:31:24 IST" duration-ms="120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.billflow.tests.AuthPageTest@1a451d4d]" started-at="2026-12-20T22:31:24 IST" name="setUp" finished-at="2026-12-20T22:31:27 IST" duration-ms="2862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifySwitchToCreateAccountShowsExtraFields()[pri:3, instance:com.billflow.tests.AuthPageTest@1a451d4d]" started-at="2026-12-20T22:31:27 IST" name="verifySwitchToCreateAccountShowsExtraFields" finished-at="2026-12-20T22:31:27 IST" duration-ms="107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySwitchToCreateAccountShowsExtraFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.billflow.tests.AuthPageTest@1a451d4d]" started-at="2026-12-20T22:31:27 IST" name="tearDown" finished-at="2026-12-20T22:31:27 IST" duration-ms="130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.billflow.tests.AuthPageTest -->
+    </test> <!-- BillFlow Web Application Tests -->
+  </suite> <!-- BillFlow Automation Test Suite -->
+</testng-results>

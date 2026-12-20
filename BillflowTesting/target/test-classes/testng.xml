@@ -1,0 +1,18 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="BillFlow Automation Test Suite">
+
+    <test name="BillFlow Web Application Tests">
+
+        <classes>
+            <class name="com.billflow.tests.AuthPageTest"/>
+            <class name="com.billflow.tests.AuthValidationTest"/>
+            <class name="com.billflow.tests.ProductManagementTest"/>
+            <class name="com.billflow.tests.CustomerManagementTest"/>
+            <class name="com.billflow.tests.BillingAndCalculationTest"/>
+            <class name="com.billflow.tests.DashboardAndReportsTest"/>
+        </classes>
+
+    </test>
+
+</suite>
